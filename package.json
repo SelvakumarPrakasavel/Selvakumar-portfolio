@@ -1,0 +1,19 @@
+{
+  "name": "selvakumar-dev",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Selvakumar Prakasavel <contact@selvakumar.dev>",
+  "license": "UNLICENSED",
+  "description": "Frosted-glass Web Designer portfolio with Three.js 3D liquid-glass animations",
+  "scripts": {
+    "start": "python server.py",
+    "dev": "python server.py"
+  },
+  "keywords": [
+    "portfolio",
+    "threejs",
+    "3d-animation",
+    "glassmorphism",
+    "product-designer"
+  ]
+}

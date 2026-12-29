@@ -1,0 +1,6 @@
+# Robots.txt for selvakumar.dev (Selvakumar Prakasavel)
+
+User-agent: *
+Allow: /
+
+Sitemap: https://selvakumar.dev/sitemap.xml

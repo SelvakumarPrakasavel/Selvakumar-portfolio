@@ -1,0 +1,40 @@
+{
+  "name": "Selvakumar Prakasavel — Personal Portfolio",
+  "short_name": "selvakumar.dev",
+  "description": "Personal portfolio of Selvakumar Prakasavel (selvakumar.dev) — AI, Cloud & Automation, Full-Stack Developer projects, Power BI/AML Analytics & GitHub in Chennai, India.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#dce0ee",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/assets/favicon-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
